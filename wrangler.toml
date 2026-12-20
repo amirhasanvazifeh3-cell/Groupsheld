@@ -1,0 +1,7 @@
+name = "fast-group-manager"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+# نکته: برای ذخیره دائمی تنظیمات گروه‌ها و لیست کاربران،
+# در داشبورد Cloudflare Workers وارد Settings -> Bindings شوید
+# و یک KV Namespace با نام دقیقا DB متصل کنید.
